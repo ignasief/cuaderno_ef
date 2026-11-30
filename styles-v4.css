@@ -347,3 +347,9 @@ body{padding-bottom:104px}
 .default-hint{display:block;margin-top:6px;color:#64748b;font-size:12px}
 
 .inc002 [hidden]{display:none!important}.inc002-option{display:flex;align-items:flex-start;gap:8px;margin:8px 0}.inc002-option input[type=checkbox]{width:18px;height:18px;flex-shrink:0}.inc002 textarea{display:block;width:100%;margin:6px 0 12px}.inc002 h4,.inc002 h5{margin:14px 0 6px}
+.inc002-option.inc003-suggested{background:#fff1b8;color:#654600;border-radius:6px;padding:8px;flex-wrap:wrap}.inc002-option.inc003-selected{background:#dcfce7;color:#14532d;border-radius:6px;padding:8px}.inc003-note{display:block;width:100%;padding-left:26px}
+
+/* INC-004: solo Evaluar */
+.eval-aneae-name {color:#b91c1c !important;font-weight:700 !important;}
+.eval-aneae-panel {border-left:4px solid #b91c1c;}
+.eval-aneae-panel summary {color:#b91c1c;cursor:pointer;}

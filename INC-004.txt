@@ -1,0 +1,2 @@
+V4.5.38 — INC-004
+Nombre ANEAE en rojo y negrita en Evaluar; etiqueta textual y consulta de medidas registradas. Solo lectura; no modifica almacenamiento ni calificaciones. No modifica informes.
