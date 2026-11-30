@@ -345,3 +345,5 @@ body{padding-bottom:104px}
 /* V4.3.4: sugerencia visual sin registrar */
 .continuous-score-buttons button.suggested-default{outline:2px dashed #64748b;outline-offset:2px}
 .default-hint{display:block;margin-top:6px;color:#64748b;font-size:12px}
+
+.inc002 [hidden]{display:none!important}.inc002-option{display:flex;align-items:flex-start;gap:8px;margin:8px 0}.inc002-option input[type=checkbox]{width:18px;height:18px;flex-shrink:0}.inc002 textarea{display:block;width:100%;margin:6px 0 12px}.inc002 h4,.inc002 h5{margin:14px 0 6px}

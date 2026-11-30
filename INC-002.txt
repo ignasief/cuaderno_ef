@@ -1,0 +1,3 @@
+INC-002 | V4.5.36 | 30/11/2026
+Ficha individual en Resumen: ANEAE, MAP de ESO, programas, DUA y seguimiento. Guardado en objeto alumno; no afecta a notas. Datos locales y copias JSON sin cifrar: uso sujeto a autorización y medidas del centro.
+Fuente: https://web.larioja.org/bor-portada/boranuncio?n=40196640-8-HTML-577030-X
