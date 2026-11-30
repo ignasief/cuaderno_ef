@@ -1,0 +1,2 @@
+V4.5.39 — INC-005
+Resumen: nombre en rojo y negrita y etiqueta ANEAE si inc002.active es true. Reutiliza el indicador y estilo de Evaluar. Sin cambios en datos, calificaciones ni exportaciones.

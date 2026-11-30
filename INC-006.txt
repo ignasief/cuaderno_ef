@@ -1,0 +1,4 @@
+V4.5.40 — INC-006
+UP1: conserva rúbrica 1.1. UP2: nueva evidencia de diseño 1.2 y decálogo sin puntualidad. UP3: nueva evidencia de cuaderno 1.1. UP4: nueva evidencia de cuaderno 2.4, independiente de reflexión 2.1.
+Control de entrega independiente. Cero manual en rúbrica si se confirma ausencia de evidencia. Las antiguas entregas 1.6 UP2/UP3 conservan sus claves y quedan archivadas sin cómputo. No se modifica la recencia ni las ponderaciones generales.
+Pendiente: cotejo curricular literal, actualización de guías externas y embebidas, prueba funcional en navegador y revisión de UP6–12 cuando existan sus fichas.
