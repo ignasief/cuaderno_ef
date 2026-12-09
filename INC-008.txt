@@ -1,0 +1,2 @@
+V4.5.42 — INC-008: criterio 3.2 exclusivamente.
+Diez UP activas: 1,2,3,5,6,7,8,9,10,11. Rúbrica común literal de seis niveles, referencia imprimible en PDF alumnado. UP5: simulación PAS y CE3 global. UP7: circuito, secuencia y reto compartido (misma clave por UP). UP4/UP12: observaciones conservadas y excluidas de propuestas nuevas; cierres confirmados conservados, aviso para revisión manual. 3.1 y 3.3 sin cambios. Pruebas Node: matriz, actividades, HTML de rúbricas, exclusión histórica, recencia, evaluación compartida y CE3. Pendiente navegador y restauración real.

@@ -1,0 +1,4 @@
+V4.5.45 — INC-011 (alcance parcial: seis asociaciones pedagógicas autorizadas).
+1.2 STEM2; 1.4 STEM5; 1.6 CPSAA4; 2.4 CE2; 4.2 CC2, CC3; 5.3 CE1, CE3.
+Etiquetas con nombre completo y todos los descriptores. No son relaciones normativas individualizadas.
+Sin cambios en datos, rúbricas, fórmulas ni matriz de UP. Actualización integral pendiente.

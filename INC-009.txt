@@ -1,0 +1,1 @@
+INC-009 · UP1: cinco criterios activos; evidencias anteriores conservadas por índice; reflexión 1.6 nueva; seguimiento CE3 por sesión; auto/co por criterio. Cierres anteriores conservados. Pruebas Node: matriz, claves, exclusión de evidencias antiguas, recencia, HTML imprimible. Pendiente navegador.
