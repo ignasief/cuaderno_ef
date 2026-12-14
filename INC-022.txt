@@ -1,0 +1,1 @@
+INC-022: UP4 agrupada en cuaderno, juego, arbitraje y CE3. Juego conserva instrumentos por sesión. Arbitraje reutiliza clave práctica 2.4 y conserva registro previo en up4Legacy428; sin migración al abrir. Pruebas de navegador pendientes.

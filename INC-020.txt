@@ -1,0 +1,1 @@
+V5.0.4 · UP2: se oculta la evidencia duplicada 1.2 de participación en Dirección. Se mantiene 1.2 dirección y 1.6, sin borrar datos ni cambiar fórmulas. Las notas históricas de participación 1.2 siguen computando.
