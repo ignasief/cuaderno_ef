@@ -1,0 +1,1 @@
+UP1: dos modos, sin selector de sesión. CE3 usa clave global51 por criterio; historial previo conservado y computado con fórmula existente. Auto/co dentro de cada modo. Sin migración nueva. Pruebas estáticas; navegador pendiente.
