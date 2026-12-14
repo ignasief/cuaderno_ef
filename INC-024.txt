@@ -1,0 +1,1 @@
+V5.0.8: encabezados comunes de evaluación UP1–UP4; UP1 sin apartado práctico vacío. UP2 conserva su interfaz. Sin cambios en instrumentos, claves ni fórmulas.

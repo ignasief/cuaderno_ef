@@ -1,0 +1,1 @@
+V5.0.7: UP2 encabezados TEORÍA, PRÁCTICA y BLOQUE 3. Cuatro botones y lógica de evaluación conservados. Sin cambios en datos ni fórmulas.

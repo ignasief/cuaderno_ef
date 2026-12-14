@@ -1,0 +1,1 @@
+UP8: retirada del criterio 4.1 mediante archivo lógico, sin renumerar evidencias ni borrar notas. UP11 conserva su índice original. Representación corporal 2.3 y 4.3; CE3 3.2 y 3.3. Documentación externa pendiente de sincronizar.

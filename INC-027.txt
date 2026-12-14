@@ -1,0 +1,1 @@
+V5.0.11: UP7 y UP8 agrupadas. UP7 3.2 confirmado en programación 5.5.3 y 7.6. UP8 rúbricas 2.3, 4.1 y 4.3 de seis niveles contextualizadas; 4.1 conserva clave original. Sin cambios de fórmulas. Prueba de navegador pendiente.

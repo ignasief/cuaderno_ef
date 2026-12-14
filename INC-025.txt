@@ -1,0 +1,1 @@
+V5.0.9: cabecera fija de las tablas grupales UP1–UP4, desplazamiento vertical dentro de la tabla y primera columna fija horizontalmente. Sin cambios en evaluación o almacenamiento. UP5–UP12 aún usan evaluación individual.

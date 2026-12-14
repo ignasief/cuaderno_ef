@@ -364,3 +364,9 @@ body.student-dock-active{padding-bottom:calc(194px + env(safe-area-inset-bottom,
 
 /* INC-016: UP1 only */
 .up1-scroll50{overflow-x:auto}.up1-table50{border-collapse:separate;border-spacing:3px;width:100%;min-width:470px}.up1-table50 th,.up1-table50 td{padding:5px;text-align:center}.up1-table50 th:first-child{position:sticky;left:0;background:#fff;color:#172635;z-index:1;text-align:left;min-width:120px}.up1-cell50{width:100%;min-width:38px;min-height:40px;border:1px solid #b6b6b6;border-radius:6px;color:#172635;background:#ffe1b3;font-weight:bold}.up1-cell50.ce-block-3{background:#ffd1e8}.up1-table50 thead .ce-block-1{background:#ff9900;color:#172635}.up1-table50 thead .ce-block-3{background:#ff69b4;color:#172635}
+
+/* INC-025: fixed gradebook headers inside a vertically and horizontally scrollable table */
+.up1-scroll50{overflow:auto;max-height: min(58vh, 560px);max-height:min(58dvh,560px);min-height:0;overscroll-behavior:contain;position:relative}
+.up1-table50 thead th{position:sticky;top:0;z-index:3;background:#e5eef5;box-shadow:0 2px 0 #cbd8e5}
+.up1-table50 thead th:first-child{left:0;top:0;z-index:4;background:#fff}
+@media print{.up1-scroll50{max-height:none;overflow:visible}.up1-table50 thead th{position:static}}

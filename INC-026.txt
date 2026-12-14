@@ -1,0 +1,1 @@
+INC-026: UP5 y UP6 agrupadas. UP5 computa en eval2. 1.3 único en hábitos. Sin borrar registros. Pruebas navegador pendientes.
