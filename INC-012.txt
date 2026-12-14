@@ -1,0 +1,3 @@
+V4.5.46 — INC-012. Candidato de revisión, no publicar sin validación.
+Fuente: 2 PROGRAMACION_2027_(2).pdf, pp. 9–12 y 25–26.
+Matriz activa 64 vínculos, 19 criterios, 12 UP. Se archivan UP3 1.3 y UP11 4.2 sin desplazar claves. Nuevas evidencias añadidas al final, incluida UP12 5.1 antes oculta. Descriptores y ODS pedagógicos sincronizados. CE3 seguimiento docente y recencia; auto/co por criterio sin reutilizar globales antiguos. No se borran datos ni cierres. Los resultados calculados pueden variar: revisar antes de desplegar. Rúbricas nuevas genéricas pendientes de aprobación; DUA por sesión, guías residuales, restauración real, navegador y PDF visual pendientes. Pruebas Node: sintaxis, matriz y tres casos de cálculo.

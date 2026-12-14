@@ -353,3 +353,11 @@ body{padding-bottom:104px}
 .eval-aneae-name {color:#b91c1c !important;font-weight:700 !important;}
 .eval-aneae-panel {border-left:4px solid #b91c1c;}
 .eval-aneae-panel summary {color:#b91c1c;cursor:pointer;}
+
+/* INC-013: fixed student navigation above the existing bottom menu */
+.student-dock47[hidden]{display:none!important}
+.student-dock47{position:fixed;left:0;right:0;bottom:calc(81px + env(safe-area-inset-bottom,0px));z-index:29;background:#fff;border-top:1px solid var(--line);padding:6px 10px;box-shadow:0 -3px 12px #0001}
+.student-dock47 .eval-fast-nav.stable-nav{max-width:760px;margin:0 auto;padding:5px;grid-template-columns:minmax(76px,108px) minmax(0,1fr) minmax(76px,108px);min-height:64px;box-sizing:border-box}
+.student-dock47 .eval-fast-position{min-width:0}.student-dock47 .eval-student-name-block{min-width:0;max-width:100%}.student-dock47 .eval-fast-position b{white-space:normal;overflow-wrap:anywhere;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.student-dock47 .student-avatar{flex-shrink:0}
+body.student-dock-active{padding-bottom:calc(194px + env(safe-area-inset-bottom,0px))}body.student-dock-active .toast{bottom:calc(186px + env(safe-area-inset-bottom,0px))}body.student-dock-active .quick-finished{bottom:calc(164px + env(safe-area-inset-bottom,0px))}
+@media print{.student-dock47{display:none!important}}

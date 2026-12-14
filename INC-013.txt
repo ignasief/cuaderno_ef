@@ -1,0 +1,1 @@
+V4.5.47 — INC-013. Barra fija en Evaluar encima del menú inferior. Reutiliza selección y fotos existentes. Guarda antes de cambiar; bloquea cambio si falla guardado. Sin cambios curriculares ni de cálculo. Base INC-012 REVISION; validaciones pendientes de esa versión siguen pendientes.

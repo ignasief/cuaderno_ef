@@ -1,0 +1,1 @@
+V4.5.48 — INC-014. Cierre colectivo CE3 por grupo y evaluación. Conserva cierres existentes, exige dos observaciones según regla individual, confirma niveles individuales, revierte cambios en memoria si falla el guardado. Sin cambios en fórmulas ni migraciones.
