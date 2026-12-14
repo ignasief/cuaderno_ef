@@ -1,0 +1,1 @@
+V5.0.13: actualización de caché PWA. Instalación con cache reload, actualización explícita del service worker y fallback por tipo de recurso. UP5–UP8 ya presentes en V5.0.12. Sin cambios de almacenamiento ni calificación.
