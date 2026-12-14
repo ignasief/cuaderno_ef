@@ -1,0 +1,1 @@
+V5.0.3 · INC-019 · UP2: diseño y decálogo separados; TIC (1.5) permanece con diseño. Dirección y bloque 3 sin cambios. Se conserva el identificador ficha y todas las claves de notas, rúbricas y fórmulas. Sin migración.
